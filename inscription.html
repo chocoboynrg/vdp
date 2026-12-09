@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inscription — Liga CODM | VDP CT</title>
+<meta name="description" content="Inscrivez votre équipe à la Liga CODM saison 1. Clôture le vendredi 25 décembre 2026 à 23h59.">
+<link rel="icon" href="assets/img/logo-vdp.svg" type="image/svg+xml">
+<meta property="og:title" content="Inscription — Liga CODM | VDP CT">
+<meta property="og:description" content="Inscrivez votre équipe à la Liga CODM saison 1. Clôture le vendredi 25 décembre 2026 à 23h59.">
+<meta property="og:image" content="https://chocoboynrg.github.io/vdpct-site/assets/img/og-image.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img class="brand-mark" src="assets/img/logo-vdp.svg" alt="" width="38" height="38">
+      <span>
+        <span class="brand-name">VDP CT</span><br>
+        <span class="brand-sub">Jeux électroniques et technologies</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="liga.html">La Liga CODM</a>
+      <a href="reglement-liga-codm.pdf" target="_blank" rel="noopener">Règlement</a>
+      <a href="inscription.html" class="is-current">Inscription</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero hero-img" style="padding-bottom: 24px; background-image: url(assets/img/bande-gameon.jpg)">
+    <div class="wrap">
+      <span class="eyebrow">CLÔTURE LE 25 DÉCEMBRE 2026 À 23H59</span>
+      <h1>Inscrire mon équipe</h1>
+      <p class="lead">Remplissez une seule fois, avec l'effectif complet sous la main. Une inscription incomplète ne peut pas être validée.</p>
+    </div>
+  </section>
+
+  <section style="padding-top: 24px; border-top: 0">
+    <div class="wrap">
+
+      <form class="form-card" id="form-inscription" action="https://formspree.io/f/mkjbojnn" method="POST">
+
+        <fieldset>
+          <legend>L'équipe</legend>
+          <p class="legend-hint">Le nom et le tag ne pourront plus changer en cours de saison.</p>
+          <div class="field-row">
+            <div class="field">
+              <label for="equipe">Nom de l'équipe <span class="req" aria-hidden="true">*</span></label>
+              <input id="equipe" name="Nom de l'equipe" type="text" required autocomplete="organization">
+            </div>
+            <div class="field">
+              <label for="tag">Tag, 2 à 4 caractères <span class="req" aria-hidden="true">*</span></label>
+              <input id="tag" name="Tag" type="text" required maxlength="4" placeholder="VDP">
+            </div>
+          </div>
+          <div class="field">
+            <label for="ville">Ville ou quartier</label>
+            <input id="ville" name="Ville" type="text">
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Le capitaine</legend>
+          <p class="legend-hint">C'est le seul interlocuteur de l'administration pendant la saison.</p>
+          <div class="field-row">
+            <div class="field">
+              <label for="capitaine">Nom du capitaine <span class="req" aria-hidden="true">*</span></label>
+              <input id="capitaine" name="Capitaine" type="text" required autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="whatsapp">Numéro WhatsApp <span class="req" aria-hidden="true">*</span></label>
+              <input id="whatsapp" name="WhatsApp" type="tel" required placeholder="+226 00 00 00 00" autocomplete="tel">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="email">Adresse email <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" required autocomplete="email">
+            </div>
+            <div class="field">
+              <label for="discord">Identifiant Discord</label>
+              <input id="discord" name="Discord" type="text">
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Les 5 titulaires</legend>
+          <p class="legend-hint">Pseudo exactement comme en jeu, UID (Open ID) et niveau du compte. Niveau 30 minimum.</p>
+
+          <div class="field-row field-row-3">
+            <div class="field">
+              <label for="j1p">Joueur 1 — pseudo <span class="req" aria-hidden="true">*</span></label>
+              <input id="j1p" name="Joueur 1 pseudo" type="text" required>
+            </div>
+            <div class="field">
+              <label for="j1u">UID <span class="req" aria-hidden="true">*</span></label>
+              <input id="j1u" name="Joueur 1 UID" type="text" inputmode="numeric" required>
+            </div>
+            <div class="field">
+              <label for="j1n">Niveau <span class="req" aria-hidden="true">*</span></label>
+              <input id="j1n" name="Joueur 1 niveau" type="number" min="30" max="500" required>
+            </div>
+          </div>
+
+          <div class="field-row field-row-3">
+            <div class="field">
+              <label for="j2p">Joueur 2 — pseudo <span class="req" aria-hidden="true">*</span></label>
+              <input id="j2p" name="Joueur 2 pseudo" type="text" required>
+            </div>
+            <div class="field">
+              <label for="j2u">UID <span class="req" aria-hidden="true">*</span></label>
+              <input id="j2u" name="Joueur 2 UID" type="text" inputmode="numeric" required>
+            </div>
+            <div class="field">
+              <label for="j2n">Niveau <span class="req" aria-hidden="true">*</span></label>
+              <input id="j2n" name="Joueur 2 niveau" type="number" min="30" max="500" required>
+            </div>
+          </div>
+
+          <div class="field-row field-row-3">
+            <div class="field">
+              <label for="j3p">Joueur 3 — pseudo <span class="req" aria-hidden="true">*</span></label>
+              <input id="j3p" name="Joueur 3 pseudo" type="text" required>
+            </div>
+            <div class="field">
+              <label for="j3u">UID <span class="req" aria-hidden="true">*</span></label>
+              <input id="j3u" name="Joueur 3 UID" type="text" inputmode="numeric" required>
+            </div>
+            <div class="field">
+              <label for="j3n">Niveau <span class="req" aria-hidden="true">*</span></label>
+              <input id="j3n" name="Joueur 3 niveau" type="number" min="30" max="500" required>
+            </div>
+          </div>
+
+          <div class="field-row field-row-3">
+            <div class="field">
+              <label for="j4p">Joueur 4 — pseudo <span class="req" aria-hidden="true">*</span></label>
+              <input id="j4p" name="Joueur 4 pseudo" type="text" required>
+            </div>
+            <div class="field">
+              <label for="j4u">UID <span class="req" aria-hidden="true">*</span></label>
+              <input id="j4u" name="Joueur 4 UID" type="text" inputmode="numeric" required>
+            </div>
+            <div class="field">
+              <label for="j4n">Niveau <span class="req" aria-hidden="true">*</span></label>
+              <input id="j4n" name="Joueur 4 niveau" type="number" min="30" max="500" required>
+            </div>
+          </div>
+
+          <div class="field-row field-row-3">
+            <div class="field">
+              <label for="j5p">Joueur 5 — pseudo <span class="req" aria-hidden="true">*</span></label>
+              <input id="j5p" name="Joueur 5 pseudo" type="text" required>
+            </div>
+            <div class="field">
+              <label for="j5u">UID <span class="req" aria-hidden="true">*</span></label>
+              <input id="j5u" name="Joueur 5 UID" type="text" inputmode="numeric" required>
+            </div>
+            <div class="field">
+              <label for="j5n">Niveau <span class="req" aria-hidden="true">*</span></label>
+              <input id="j5n" name="Joueur 5 niveau" type="number" min="30" max="500" required>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Les remplaçants</legend>
+          <p class="legend-hint">Jusqu'à 3 joueurs, une ligne chacun : pseudo, UID, niveau. Laissez vide si vous n'en avez pas.</p>
+          <div class="field">
+            <label for="remplacants">Remplaçants</label>
+            <textarea id="remplacants" name="Remplacants" placeholder="TagJoueur6 | 1234567890123456789 | 120&#10;TagJoueur7 | 9876543210987654321 | 95"></textarea>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Engagement</legend>
+          <div class="check">
+            <input id="reglement" name="Accepte le reglement" type="checkbox" value="oui" required>
+            <label for="reglement">Je certifie que les comptes déclarés appartiennent aux joueurs de mon équipe, et j'accepte le <a href="reglement-liga-codm.pdf" target="_blank" rel="noopener">règlement de la Liga CODM</a> au nom de tout mon effectif. <span class="req" aria-hidden="true">*</span></label>
+          </div>
+          <div class="check">
+            <input id="dispo" name="Disponible aux horaires" type="checkbox" value="oui" required>
+            <label for="dispo">Mon équipe est disponible les samedis et dimanches à 20h00 et les mercredis à 20h30. <span class="req" aria-hidden="true">*</span></label>
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Envoyer l'inscription</button>
+          <button class="btn btn-wa" type="button" id="btn-whatsapp">Envoyer plutôt par WhatsApp</button>
+        </div>
+
+        <p style="color: var(--muted); font-size: 15px; margin: 18px 0 0">Le bouton WhatsApp reprend ce que vous venez de remplir et ouvre une conversation avec le message déjà écrit. Aucun compte n'est nécessaire.</p>
+
+      </form>
+
+      <div class="note">
+        <strong>Après l'envoi :</strong> l'administration vérifie les comptes et confirme l'inscription par WhatsApp sous 48 heures. Une équipe n'est inscrite qu'une fois cette confirmation reçue.
+      </div>
+
+      <div class="note note-warn">
+        <strong>Ce qui fait refuser un dossier :</strong> un UID erroné, un compte de moins de niveau 30, un compte créé après le 1er décembre 2026, ou un joueur déjà déclaré dans une autre équipe.
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <strong style="color: var(--text)">VDP CT</strong> — Club de jeux électroniques et technologies<br>
+      Esport · Drones · Compétitions technologiques
+    </div>
+    <div>
+      <a href="index.html">Accueil</a> ·
+      <a href="liga.html">La Liga CODM</a> ·
+      <a href="reglement-liga-codm.pdf" target="_blank" rel="noopener">Règlement PDF</a> ·
+      <a href="mailto:chocoboynrg@gmail.com">Nous écrire</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/inscription.js"></script>
+
+</body>
+</html>
